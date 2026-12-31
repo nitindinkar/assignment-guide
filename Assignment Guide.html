@@ -1,57 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Assignment Guide</title><meta name="claude:search" content="A student assignment-help website with an animated notebook hero, subject list, how-it-works steps, FAQ and a request form. Blue, white and highlighter yellow.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f7f9ff;--card:#fff;--ink:#17204d;--blue:#2432a8;--hi:#ffd83d;--red:#e5484d;--line:#d5dcf5;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#10142b;--card:#181e3d;--ink:#eef0ff;--blue:#8f9bff;--line:#2d3666}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#10142b;--card:#181e3d;--ink:#eef0ff;--blue:#8f9bff;--line:#2d3666}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font:17px/1.6 'Bricolage Grotesque',system-ui,sans-serif}
-.w{max-width:1080px;margin:auto;padding:0 20px}
-nav{display:flex;gap:20px;align-items:center;justify-content:space-between;padding-block:16px;flex-wrap:wrap}
-.logo{display:flex;gap:10px;align-items:center;font-weight:800;font-size:21px}.logo svg{width:42px}
-nav a{color:var(--ink);text-decoration:none;margin-left:16px}
-.tk{stroke-dasharray:60;animation:draw 1s .4s both}@keyframes draw{from{stroke-dashoffset:60}}
-.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center;padding-block:48px 72px}
-h1{font-size:clamp(38px,6vw,66px);line-height:1.05;font-weight:800}h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px;line-height:1.15}
-.hero p{margin:20px 0 28px;max-width:46ch}
-.btn{display:inline-block;background:var(--hi);color:#17204d;border:0;border-radius:40px;padding:14px 28px;font:600 17px 'Bricolage Grotesque',sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}.btn:hover{transform:translateY(-3px) rotate(-1deg)}
-.page{position:relative;background:var(--card) repeating-linear-gradient(transparent 0 43px,var(--line) 43px 44px);border:1px solid var(--line);border-radius:6px 22px 22px 6px;padding:44px 24px 44px 62px;font:22px/44px Kalam,cursive;transform:rotate(2deg);box-shadow:12px 14px 0 var(--blue)}
-.page:before{content:"";position:absolute;left:46px;top:0;bottom:0;width:2px;background:var(--red)}
-.page span{background:linear-gradient(var(--hi),var(--hi)) no-repeat 0 85%/0 30%;animation:mark .8s forwards}
-.page div{animation:in .6s both}.page div:nth-child(2){animation-delay:.6s}.page div:nth-child(3){animation-delay:1.2s}.page div:nth-child(4){animation-delay:1.8s}
-.page div:nth-child(2) span{animation-delay:1.4s}.page div:nth-child(3) span{animation-delay:2s}.page div:nth-child(4) span{animation-delay:2.6s}
-@keyframes mark{to{background-size:100% 30%}}@keyframes in{from{opacity:0;transform:translateX(-14px)}}
-.band{background:#2432a8;color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:700 22px Kalam,cursive}.band div{display:inline-block;animation:run 22s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
-section{padding-block:64px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--blue);border-radius:4px 4px 16px 16px;padding:20px;transition:.25s}.card:hover{border-top-color:var(--hi);transform:rotate(-1.5deg)}
-ol{padding-left:24px;max-width:60ch}li{margin-bottom:14px}
-details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}
-form{display:grid;gap:12px;max-width:520px}input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;width:100%}
-footer{margin-top:72px;padding-block:28px;border-top:1px solid var(--line)}
-:focus-visible{outline:3px solid var(--red)}
-@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}}
-</style></head><body>
-<nav class="w"><div class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#2432a8"/><path d="M17 46L31 16l13 30" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path class="tk" d="M22 37l8 7 24-22" fill="none" stroke="#ffd83d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>Assignment Guide</div><div><a href="#subjects">Subjects</a><a href="#how">How it works</a><a href="#ask">Get help</a></div></nav>
-<header class="w hero"><div><h1>Stuck on an assignment? Let’s work it out.</h1><p>Get a subject mentor to explain the topic, plan your structure, check your references and review your draft before you submit.</p><a class="btn" href="#ask">Get assignment help</a></div>
-<div class="page" aria-label="Sample checklist"><div>✓ <span>Understand the question</span></div><div>✓ <span>Build a clear outline</span></div><div>✓ <span>Cite your sources properly</span></div><div>✓ <span>Submit with confidence</span></div></div></header>
-<div class="band" aria-hidden="true"><div id="run">Management ✎ Law ✎ Nursing ✎ Programming ✎ Accounting ✎ Statistics ✎ Engineering ✎ English ✎ </div></div>
-<section class="w" id="subjects"><h2>Help for your subject</h2><div class="grid">
-<div class="card"><h3>Programming</h3><p>Debugging and logic in Python, C and Java.</p></div>
-<div class="card"><h3>Management</h3><p>Case study analysis, SWOT and report structure.</p></div>
-<div class="card"><h3>Maths and statistics</h3><p>Step-by-step methods, regression and data charts.</p></div>
-<div class="card"><h3>Law</h3><p>Framing arguments and citing cases.</p></div>
-<div class="card"><h3>Essays and research</h3><p>Outlines, proofreading and APA or MLA referencing.</p></div>
-<div class="card"><h3>Engineering</h3><p>Concepts, calculations and technical reports.</p></div></div></section>
-<section class="w" id="how"><h2>How it works</h2><ol><li><b>Send your question.</b> Tell us the subject, topic and due date.</li><li><b>Get a quote.</b> We confirm the price and time before any work starts.</li><li><b>Learn with a mentor.</b> Go through explanations, examples and feedback on your draft.</li><li><b>Submit your own work.</b> Finish it with a clear understanding of the topic.</li></ol></section>
-<section class="w"><h2>Common questions</h2><details><summary>Will you write the assignment for me to submit?</summary><p>No. We teach, give examples and review your draft. The work you submit is yours.</p></details><details><summary>Can you help with an urgent deadline?</summary><p>Send the date with your request and we will tell you honestly what is possible.</p></details></section>
-<section class="w" id="ask"><h2>Tell us what you need</h2><form id="f"><input id="n" placeholder="Your name" aria-label="Your name" required><select id="s" aria-label="Subject"><option>Programming</option><option>Management</option><option>Maths and statistics</option><option>Law</option><option>Essays and research</option><option>Engineering</option><option>Other</option></select><input id="d" type="date" aria-label="Due date" required><textarea id="q" rows="4" placeholder="Topic or question" aria-label="Topic or question" required></textarea><button class="btn">Send on WhatsApp</button><p id="o" role="status"></p></form></section>
-<footer class="w">© 2027 Assignment Guide. Study support that respects your college’s academic rules.</footer>
-<script>
-const PHONE=''; // your WhatsApp number with country code, e.g. 91XXXXXXXXXX
-const r=document.getElementById('run');r.textContent+=r.textContent;
-document.getElementById('f').onsubmit=e=>{e.preventDefault();const v=i=>document.getElementById(i).value;
-const m='Hi, I am '+v('n')+'. Subject: '+v('s')+'. Due: '+v('d')+'. '+v('q');
-if(PHONE)window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(m),'_blank');
-document.getElementById('o').textContent=PHONE?'Opening WhatsApp…':'Demo only, nothing was sent. Your message: '+m};
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url=index.html">
+  <title>Redirecting to Assignment Guide</title>
+</head>
+<body>
+  <p>Redirecting to <a href="index.html">Assignment Guide</a>...</p>
+</body>
+</html>
