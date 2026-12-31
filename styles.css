@@ -279,6 +279,10 @@ a {
   padding-block: 84px;
 }
 
+.section--compact {
+  padding-block: 36px 64px;
+}
+
 .section-alt {
   background: var(--surface-alt);
   border-block: 1px solid var(--line);
@@ -304,6 +308,23 @@ a {
   padding-block: 64px 52px;
   border-bottom: 1px solid var(--line);
   background: linear-gradient(180deg, var(--surface-alt) 0%, var(--bg) 100%);
+}
+
+.page-hero--compact {
+  padding-block: 28px 24px;
+}
+
+.page-hero--compact .eyebrow {
+  margin-bottom: 10px;
+}
+
+.page-hero--compact h1 {
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+}
+
+.page-hero--compact p {
+  margin-top: 8px;
+  font-size: 1rem;
 }
 
 .page-hero p {
@@ -595,6 +616,14 @@ a {
   border-radius: var(--radius-lg);
   padding: 36px;
   box-shadow: var(--shadow-md);
+}
+
+.form-card--compact {
+  padding: 26px 28px;
+}
+
+.form-card--compact .form-grid {
+  gap: 14px;
 }
 
 .form-grid {
